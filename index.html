@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="電轉引路 Re:Route，2026 和泰 AI 黑客松換車決策提案。">
+  <title>電轉引路 Re:Route</title>
+  <style>
+    :root { color-scheme: dark; --ink:#edf8f6; --muted:#b0c8c6; --accent:#8df4c6; --line:#365454; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:#101e22; color:var(--ink); font:1rem/1.7 system-ui,sans-serif; }
+    .wrap { width:min(66rem, calc(100% - 2.5rem)); margin:auto; }
+    header { background:radial-gradient(ellipse at 85% 10%, #235448, transparent 72%), #14292e; padding:clamp(3rem,9vw,7rem) 0; border-bottom:1px solid var(--line); }
+    .eyebrow { color:var(--accent); letter-spacing:.1em; margin:0 0 1rem; }
+    h1 { font-size:clamp(2.75rem,8vw,6rem); line-height:1.07; margin:0; letter-spacing:-.05em; }
+    h1 span { display:block; color:var(--accent); }
+    .intro { max-width:37rem; font-size:clamp(1rem,2.5vw,1.25rem); }
+    a { color:var(--accent); }
+    a:focus-visible { outline:3px solid white; outline-offset:4px; }
+    .demo { display:inline-block; padding:.7rem 1.2rem; margin-top:.65rem; color:#102822; background:var(--accent); border-radius:.45rem; font-weight:700; text-decoration:none; }
+    section { margin:3.5rem 0; }
+    h2 { font-size:1.8rem; margin:0 0 1rem; }
+    h3 { font-size:1.15rem; margin:0 0 .35rem; }
+    p { color:var(--muted); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr)); gap:.9rem; }
+    article { padding:1.25rem; border:1px solid var(--line); border-radius:.65rem; background:#16292d; }
+    article p { margin:0; }
+    footer { border-top:1px solid var(--line); padding:1.25rem 0; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <p class="eyebrow">2026 和泰 AI 黑客松</p>
+      <h1>電轉引路 <span>Re:Route</span></h1>
+      <p class="intro">每天開多遠、平常在哪裡停車、能不能充電？從日常用車需求出發，比較純電、插電式油電、油電和汽油車。</p>
+      <a class="demo" href="https://posen981116.pages.dev">體驗原始 Demo ↗</a>
+    </div>
+  </header>
+  <main class="wrap">
+    <section aria-labelledby="modules">
+      <h2 id="modules">提案的六個模組</h2>
+      <div class="grid">
+        <article><h3>續航情境</h3><p>把日常通勤與假日長途分開看，釐清需要多少續航與充電彈性。</p></article>
+        <article><h3>持有成本</h3><p>把購車、能源、保養和折舊一起納入比較。</p></article>
+        <article><h3>充電指南</h3><p>依住家及公司停車條件，提供裝樁或使用公共充電的方向。</p></article>
+        <article><h3>購車對話</h3><p>讓使用者針對電池壽命、保固與日常使用提出問題。</p></article>
+        <article><h3>動力推薦</h3><p>綜合里程、成本和充電條件，說明各種動力方案的取捨。</p></article>
+        <article><h3>EV 阻力洞察</h3><p>提案規劃經使用者同意後，彙整去識別化的購車顧慮，作為服務改善依據。</p></article>
+      </div>
+    </section>
+    <section aria-labelledby="progress">
+      <h2 id="progress">原型與後續規劃</h2>
+      <p>提案記載，原始 Demo 已實作規則式充電指南與基本 Gemini 問答。地圖與里程預測、個人化成本試算、展間報告銜接和阻力儀表板屬於後續規劃。</p>
+    </section>
+  </main>
+  <footer><div class="wrap"><p>完全沒有問題的啦！｜林子彧、王承彥、張博程</p></div></footer>
+</body>
+</html>
