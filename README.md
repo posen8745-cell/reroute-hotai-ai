@@ -1,8 +1,8 @@
 # 電轉引路 Re:Route
 
-2026 和泰 AI 黑客松提案。從通勤里程、充電條件與用車成本出發，協助消費者比較純電（EV）、插電式油電（PHEV）、油電（HEV）與汽油車。
+2026 和泰 AI 黑客松參賽提案。從通勤里程、充電條件與用車成本出發，協助消費者比較純電（EV）、插電式油電（PHEV）、油電（HEV）與汽油車。
 
-[體驗原始 Demo](https://posen981116.pages.dev)
+[體驗原始 Demo](https://posen981116.pages.dev) · [查看完整參賽簡報（PDF）](./reroute-proposal.pdf)
 
 ## 我們想解決的問題
 
